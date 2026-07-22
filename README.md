@@ -1,3 +1,7 @@
+<!-- Banner -->
+<p align="center">
+  <img src="https://assets-v2.lottiefiles.com/a/3cc5f6fe-117f-11ee-8951-97f878212d11/1sc3xSGOkK.gif" width="100%" alt="Banner"/>
+</p>
 <h1 align="center">Hi 👋, I'm Sakib Munshi</h1>
 <h3 align="center">Aspiring Data Analyst | Excel • SQL • Python • Power BI</h3>
 
