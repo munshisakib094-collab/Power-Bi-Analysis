@@ -3,17 +3,23 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=munshi-sakib&label=Profile%20views&color=0e75b6&style=flat" alt="munshi-sakib" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=munshi-sakib" alt="munshi-sakib" /></a> </p>
+- 🔭 I’m currently working on **...**
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+- 🌱 I’m currently learning **Data Analytics**
 
-- 🔭 I’m currently working on **Blinkit**
+- 👯 I’m looking to collaborate on **...**
 
-- 🌱 I’m currently learning **Excel Advance, Python, Sql, PowerBi Advance**
+- 🤝 I’m looking for help with **...**
+
+- 👨‍💻 All of my projects are available at [...](...)
+
+- 💬 Ask me about **...**
 
 - 📫 How to reach me **munshisakib094@gmail.com**
 
-- ⚡ Fun fact **i think i am funny**
+- 📄 Know about my experiences [...](...)
+
+- ⚡ Fun fact **i am funny**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -27,5 +33,3 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=munshi-sakib&show_icons=true&locale=en&layout=compact" alt="munshi-sakib" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=munshi-sakib&show_icons=true&locale=en" alt="munshi-sakib" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=munshi-sakib&" alt="munshi-sakib" /></p>
