@@ -1,4 +1,4 @@
-# Hi, i'am Sakib 👋
+# Hi, i'am Sakib .👋
 🧠 Aspiring Data Analyst with skils Excel and Power Bi.<br>
 🧹 I love working data, cleaning it,<br>
 📊 and creating dashboards.<br>
