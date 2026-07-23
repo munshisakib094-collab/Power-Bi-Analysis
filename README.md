@@ -33,14 +33,25 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/shakib-munshi">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/shakib-munshi-321513403/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
 
-<a href="https://instagram.com/munshi_sakib_">
-<img src="https://skillicons.dev/icons?i=instagram" />
-</a>
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/munshi_shakib_/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
+  </a>
 
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/share/1FpLKvB1nW/" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="48" height="48" alt="Facebook" />
+  </a>
+
+  <!-- Gmail -->
+  <a href="mailto:munshisakib094@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
+  </a>
 </p>
 
 ---
